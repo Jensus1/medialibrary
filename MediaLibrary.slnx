@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MediaLibrary.Api/MediaLibrary.Api.csproj" />
+  </Folder>
+</Solution>
