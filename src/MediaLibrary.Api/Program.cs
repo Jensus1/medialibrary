@@ -1,5 +1,6 @@
 using MediaLibrary.Api.Data;
 using Microsoft.EntityFrameworkCore;
+using MediaLibrary.Api.Endpoints;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -38,6 +39,8 @@ app.MapGet("/weatherforecast", () =>
     return forecast;
 })
 .WithName("GetWeatherForecast");
+
+app.MapMediaItemEndpoints();
 
 app.Run();
 
